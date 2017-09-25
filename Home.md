@@ -1,5 +1,10 @@
 # ZarahDB Wiki/Blog
 
+### 9/24/2017
+**Slow Getting Started - The Whole "Real Life" thing**
+I really look forward to spending more time on ZarahDB as time allows, but to be honest, time just hasn't allowed it. I picked up a side job on top of my full time job to help a friend and OMG it about killed me. :-)  I had to set it aside, there just isn't enough time for two jobs and a family. Hopefully I can start to once again give ZarahDB some attention.
+
+
 ### 4/12/2017
 **Streaming Development Sessions each Sunday**
 
